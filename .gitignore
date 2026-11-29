@@ -1,2 +1,9 @@
 # BRISC2025 dataset
 /data/BRISC2025/
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
